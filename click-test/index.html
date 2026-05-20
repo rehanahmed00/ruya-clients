@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Bakery — Fresh Baked Goods Daily</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-amber-50 text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-amber-700">Test Bakery</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-amber-700 transition">About</a>
+                <a href="#menu" class="text-gray-600 hover:text-amber-700 transition">Menu</a>
+                <a href="#gallery" class="text-gray-600 hover:text-amber-700 transition">Gallery</a>
+                <a href="#contact" class="bg-amber-600 text-white px-5 py-2 rounded-full hover:bg-amber-700 transition">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-br from-amber-100 to-orange-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block bg-amber-200 text-amber-800 px-4 py-1 rounded-full text-sm font-semibold mb-6">Fresh Every Morning</span>
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">Baked with Love,<br>Served with Joy</h1>
+            <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Artisan breads, pastries, and cakes made fresh daily using traditional recipes and the finest ingredients.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-amber-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-amber-700 transition shadow-lg">Order Now</a>
+                <a href="#menu" class="bg-white text-amber-700 border-2 border-amber-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-amber-50 transition">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+                <p class="text-gray-600 text-lg leading-relaxed mb-4">Test Bakery was founded with a simple belief: everyone deserves fresh, high-quality baked goods made with care. Our bakers arrive before dawn every morning to ensure everything is fresh when you walk through our doors.</p>
+                <p class="text-gray-600 text-lg leading-relaxed">From sourdough bread to delicate pastries, every item is crafted using time-honored techniques and the finest local ingredients.</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&h=600&fit=crop" alt="Freshly baked bread" class="w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4">Our Specialties</h2>
+            <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">Freshly baked every morning</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-amber-50 p-8 rounded-2xl hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-4">🍞</div>
+                    <h3 class="text-xl font-bold mb-3">Artisan Breads</h3>
+                    <p class="text-gray-600">Sourdough, ciabatta, whole wheat, and more — baked fresh daily.</p>
+                </div>
+                <div class="bg-amber-50 p-8 rounded-2xl hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-4">🧁</div>
+                    <h3 class="text-xl font-bold mb-3">Pastries & Cakes</h3>
+                    <p class="text-gray-600">Croissants, muffins, cupcakes, and custom celebration cakes.</p>
+                </div>
+                <div class="bg-amber-50 p-8 rounded-2xl hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-4">☕</div>
+                    <h3 class="text-xl font-bold mb-3">Coffee & Drinks</h3>
+                    <p class="text-gray-600">Freshly brewed coffee, teas, and smoothies to pair with your treat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 px-6 bg-amber-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Creations</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1558303155-e6e3d0c1e0e4?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+                <img src="https://images.unsplash.com/photo-1535920527002-b35e96722da9?w=400&h=300&fit=crop" class="rounded-xl w-full h-48 object-cover hover:opacity-90 transition">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-amber-700 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Order?</h2>
+            <p class="text-xl text-amber-100 mb-10">Visit us or place an order online. We'd love to serve you!</p>
+            <div class="bg-white rounded-2xl p-8 max-w-lg mx-auto text-gray-800 shadow-2xl">
+                <form class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:outline-none">
+                    <input type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:outline-none">
+                    <textarea placeholder="Your Order / Message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:outline-none"></textarea>
+                    <button type="submit" class="w-full bg-amber-600 text-white py-3 rounded-lg font-semibold hover:bg-amber-700 transition">Send Order</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-lg font-semibold text-white mb-2">Test Bakery</p>
+            <p class="text-sm">© 2026 Test Bakery. All rights reserved.</p>
+            <p class="text-xs mt-4 text-gray-500">Website by Ruya Web Studio</p>
+        </div>
+    </footer>
+
+</body>
+</html>
